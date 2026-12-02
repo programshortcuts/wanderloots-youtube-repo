@@ -524,14 +524,25 @@ export function initInjectContentListeners() {
         activateSidebarLink(link, { fromSidebarActivation: true });
     });
     sideBar.addEventListener('keydown', e => {
-        const key = e.key.toLowerCase()
-        // if(key == 'meta' || key == 'shift'){
-        if(e.metaKey || e.shiftKey){
-            if(key === 'enter'){
-                e.preventDefault()
-                e.stopImmediatePropagation()
-                return
+        const key = e.key.toLowerCase();
+        const link = e.target.closest('.side-bar-links a[href]');
+
+        if (e.metaKey || e.shiftKey) {
+            if (key === 'enter') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                return;
             }
+        }
+
+        // Activate sidebar links with Spacebar
+        if (key === ' ' && link) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+
+            e.preventDefault();
+            e.stopImmediatePropagation();
+
+            if (!e.repeat) link.click();
         }
     });
     // Native Enter on anchors emits a click; no competing keydown injector.
