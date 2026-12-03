@@ -1,4 +1,5 @@
 /* Course counterpart of topics/css/components/side-bar.css. */
+
 ul > li > ul h5 {
     font-size: 80% ;
 }
@@ -77,11 +78,14 @@ ul > li > ul h5 {
     .side-bar {
         max-width: 22vw;
     }
+    .side-bar ul > li > ul > li,
     .side-bar ul > li > ul > li a *,
     .side-bar ul > li > ul > li a  {
         margin-left: 5%;
-        font-size: 80%;
+        font-size: 20% !important;
+        transform: scale(.8);
     }
+    
 }
 @media (max-width: 720px) {
     .side-bar {
@@ -95,7 +99,11 @@ ul > li > ul h5 {
         margin-left: 3%;
     }
 
+
+
+
     .side-bar-links>h4,
+    
     .side-bar-links>li>ul>li>a>*,
     .side-bar-links>li>ul>li>a {
         font-size: 80% !important;
