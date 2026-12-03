@@ -78,12 +78,15 @@ ul > li > ul h5 {
     .side-bar {
         max-width: 22vw;
     }
-    .side-bar ul > li > ul > li,
+    .side-bar ul > li > ul > li{
+
+        /* font-size: 20% !important; */
+        transform: scale(.8);
+    }
     .side-bar ul > li > ul > li a *,
     .side-bar ul > li > ul > li a  {
         margin-left: 5%;
-        font-size: 20% !important;
-        transform: scale(.8);
+        font-size: 90%;
     }
     
 }
