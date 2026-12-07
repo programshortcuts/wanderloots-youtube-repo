@@ -33,21 +33,19 @@
             data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-1.png"
                 data-timestamp="295">                
                 <h4>3. Open HIDDEN <span class="rb"><code>.hermes</code></span> directory</h4>
-                <sup class="r">FIX THIS VIDEO</sup>
-                <div class="imgs-container">
-                    <div class="step-vid ">
-                        <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-01/media/2.png"
-                        src="side-bar-links-pages/03-02/03-02-01/media/2.mov"></video>
-                        <div class="vid-cntrl-btns">
-                            <button class="fwdBtn">&lt;&lt;</button>
-                            <button class="playbtn">></button>
-                            <button class="rwdBtn">>></button>
-                        </div>
+                
+                <div class="step-vid ">
+                    <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-01/media/2.png"
+                    src="side-bar-links-pages/03-02/03-02-01/media/2.mov"></video>
+                    <div class="vid-cntrl-btns">
+                        <button class="fwdBtn">&lt;&lt;</button>
+                        <button class="playbtn">></button>
+                        <button class="rwdBtn">>></button>
                     </div>
                 </div>
                 <div class="step-txt ">
                     <p>
-                        Then go to hermes folder in your home direcotyr, IT's HIDDEN, 
+                        Then go to hermes folder in your home direcoty, IT'S HIDDEN, 
                         <br> so press  ⌘ + ⇧ + . 
                         <br>This will show hidden files, then navigate to and open 
                         <code>config.yaml</code>
@@ -58,7 +56,7 @@
             </div>
             <!-- 3. -->
             <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
-            data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-1.png"
+            data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
                 data-timestamp="315">                
                 <h4>3. <code class="rb">config.yaml</code></h4>
                 <div class="step-img">
@@ -72,11 +70,11 @@
                         <code tabindex="0" class="copy-code">
 ollama launch hermes-desktop</code>
                     </div>
-                    
-                    <div class="code-container">
-                        <code tabindex="0" class="copy-code">
-                            /workspace-hermes</code>
-                    </div>
+                    <p>
+                        Go Down to and see <span class="l">cwd</span> 'current working directory'
+                        is now <code>/workspace-hermes </code>
+                        <br>(After you restart)
+                    </p>
                     <p>
                         <span class="t">*** Important NOTE</span>, this will not change for <span class="m">profiles</span> you have created
                     </p>
@@ -92,7 +90,34 @@ ollama launch hermes-desktop</code>
                         </div>
                     </div>             
                 </div>
+            </div>
+            <!-- 4. -->
+            <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
+                data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
+                data-timestamp="330">                
+                <h4>4. <span class="r">docker_workspace</span> now <span class="l">docker_mount_cwd_to_workspace: false</span></h4>
+                <div class="step-img">
+                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-01/media/3.png" alt="">
+                </div>
+                <div class="step-txt ">
+                    <p>
+                        In the tutorial he explains how you would assign docker_workspace to same directory, that doesn't exists now, 
+                        <span class="t">I'M Not SURE what to do</span> i think 
+                        set ,
+                        <br>
+                        <code class="l">docker_mount_cwd_to_workspace: false</code> to true, 
+                    </p>
+                    <p>
+                        QUIT and restart heremes, you'll see <code>config.yaml</code> file change to hermes
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+ollama launch hermes-desktop</code>
+                    </div> 
                 
+                    <p>... continue to next lesson
+                        2. <span class="rb">Docker</span> <span class="lb">container</span>
+                    </p>
             </div>
         </div>
     </div> 
