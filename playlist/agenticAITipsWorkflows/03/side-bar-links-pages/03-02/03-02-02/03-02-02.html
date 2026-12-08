@@ -5,69 +5,58 @@
     </header>
     <div class="main-container-colorCode">
         <div class="steps-container">
-            
             <!-- 1. -->
-            <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
+             <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
             data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
-                data-timestamp="330">                
+                data-timestamp="315">                
                 
                 <div class="step-img">
-                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-01/media/4.png" alt="">
+                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-02/media/1.png" alt="">
                 </div>
                 <div class="step-txt ">
-                    <h4>4. <span class="r">docker_workspace</span> now <span class="l">docker_mount_cwd_to_workspace: false</span></h4>
+                    <h4>1. Change Advanced -> Terminal Backend -> Execution Backend</h4>
                     <p>
-                        In the tutorial he explains how you would assign docker_workspace to same directory, that doesn't exists now, 
-                        <span class="t">I'm Not SURE what to do</span> i think 
-                        set ,
-                        <br>
-                        <code class="m">docker_mount_cwd_to_workspace: false</code> to true, 
+                        Change Advanced -> Terminal Backend -> Execution Backend to <span class="rb"> Docker</span>
                     </p>
                         <p>
                         QUIT and <span class="t">restart</span> heremes, you'll see <code>config.yaml</code> file change to hermes
                     </p>
                     <div class="code-container">
                         <code tabindex="0" class="copy-code">
-ollama launch hermes-desktop</code>
-                    
+    ollama launch hermes-desktop</code>
+                        
+                    </div> 
+                    <p>
+                        close re-open ,    
+                    </p>
+                    <code>config.yaml</code>
+                    <p>
+                        see, <code class="l">backend:</code> is now <span class="rb">docker</span>
+                        and container is appears in <span class="rb">docker desktop</span>
+                    </p>
                 </div> 
-                
-                <p>
-                    close re-open ,    
-                </p>
-                <code>config.yaml</code>
-                <p>
-                    see, <code class="l">backend:</code> is now <span class="rb">docker</span>
-                    and container is appears in <span class="rb">docker desktop</span>
-                </p>
-            </div>
-            <div class="imgs-container">
-                <div class="step-img">
-                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-02/media/1b.png" alt="">
-                </div>
-                <div class="step-vid ">
-                    <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-02/media/1c.png"
-                    src="side-bar-links-pages/03-02/03-02-02/media/1c.mov"></video>
-                    <div class="vid-cntrl-btns">
-                        <button class="fwdBtn">&lt;&lt;</button>
-                        <button class="playbtn">></button>
-                        <button class="rwdBtn">>></button>
+                <div class="imgs-container">
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-02/media/1b.png" alt="">
                     </div>
-                </div>             
+                    <div class="step-vid ">
+                        <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-02/media/1c.png"
+                        src="side-bar-links-pages/03-02/03-02-02/media/1c.mov"></video>
+                        <div class="vid-cntrl-btns">
+                            <button class="fwdBtn">&lt;&lt;</button>
+                            <button class="playbtn">></button>
+                            <button class="rwdBtn">>></button>
+                        </div>
+                    </div>             
+                </div>
+                
+                
             </div>
-            <div class="stept-txt">
-                <p>
-                    I don't know what when i ask where it is it says User/tt/.hermes/profiles/gemma ???
-                </p>
-                <p>
-                    OOO, i asked the wrong question
-                </p>
-            </div>
-        </div>
-        <!-- 2. -->
-        <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
-            data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
-                data-timestamp="330">                
+
+            <!-- 2. -->
+            <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3"
+                data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
+                    data-timestamp="330">                
                 
                 <div class="step-vid ">
                     <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-02/media/2.png"
@@ -84,16 +73,61 @@ ollama launch hermes-desktop</code>
                         the created workspace-hermes directory is not located in the <span class="lb">container</span>
                         in <span class="rb">docker desktop</span>
                     </p>
+                    <p>
+                        Go to <span class="rb">hermes desktop</span> 
+                        <br>click the container, 
+                        <br>find the directory <code>/workspace-hermes</code> in Files
+
+                    </p>
+                    <p>
+                        <span class="t">**NOTE in video</span> at the beggining, you can see i asked <span>
+                        <span class="rb">Hermes</span> to change the name of the directory within the container that 
+                        hermes is using in <span class="rb">docker desktop</span>
+                    </p>
                 </div>             
 
+                
             </div>
-            <div class="stept-txt">
-                <p>
-                    I don't know what when i ask where it is it says User/tt/.hermes/profiles/gemma ???
-                </p>
-                <p>
-                    OOO, i asked the wrong question
-                </p>
+            <!-- 3. -->
+             <div tabindex="0" class="step-float" data-timestamp="330"                               
+             data-vid-img="side-bar-links-pages/03-02/03-02-01/media/03-02-01-3.png"
+             data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3">
+                <div class="step-img">
+                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-01/media/3.png" alt="">
+                </div>
+                <div class="step-txt ">
+                    <h4>3. Change Working Directory to correct name</h4>
+                    <p>
+                        I'm changing Working Directiory in <span class="rb">hermes desktop</span> ⌘ + , 
+                        <br> to 
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+                            /working-hermes</code>
+                    </div>
+                    
+                    <p>
+                        quitting and restarting 
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+ollama launch hermes-desktop</code>
+                    </div> 
+                    <p>
+                        Now it's correct
+                    </p>
+                
+                </div>
+                <div class="imgs-container">
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-02/media/3b.png" alt="">
+                    </div>
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-02/media/3c.png" alt="">
+                    </div>
+                    
+                </div>
+            
             </div>
         </div>
     </div> 
