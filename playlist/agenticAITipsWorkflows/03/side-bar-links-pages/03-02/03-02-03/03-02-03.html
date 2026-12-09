@@ -29,6 +29,18 @@ docker_volume:
                         I'm deletig the container, re-doing everyting, naming working directory in hermees desktop to 
                         workspace, to not confuse anything
                     </p>
+                    <p>
+                        <span class="t">**Make sure you also change</span> workspace directory in <span class="m">gemma</span> profile,
+                        restart, 
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+ollama launch hermes-desktop</code>
+                    </div>
+                    <p>** i made alias called 
+                        <br>olhd
+                    </p>
+                    
 
                     
                     
@@ -37,9 +49,116 @@ docker_volume:
                     <div class="step-img">
                         <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/1b.png" alt="">
                     </div>
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/1c.png" alt="">
+                    </div>
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/1d.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <!-- 2. -->
+            <div tabindex="0" class="step-float" data-timestamp="485" data-autofocus data-auto-focus
+                data-vid-img="side-bar-links-pages/03-02/03-02-03/media/03-02-03-1.png"
+                data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3">
+                <div class="step-img">
+                    <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/2.png" alt="">
+                </div>
+                <div class="step-txt">
+                    <h4>2. <span class="t">STUCK</span> can't connect</h4>
+                    <p>
+                        hermes-dir in home directory to workspace in docker container, 
+                        is set everthing back, 
+                        <br>workspace -> Projects & discovery -> Working Directory to 
+                        <br>/workspace
+                    </p>
+                    <p>
+                        And, Advanced -> Terminal backend -> Execution Backend to Docker 
+                    </p>
+                    <p>
+                        Delete container, close everything restart everything, 
+                        Docker Desktop, hermes desktop ,
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+ollama launch hermes-desktop</code>
+                    </div>
+                    
+                    
+                </div>
+                <div class="imgs-container">
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/2b.png" alt="">
+                    </div>
+                    <div class="step-img">
+                        <img loading="lazy" src="side-bar-links-pages/03-02/03-02-03/media/2c.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="step-txt">
+                    <p>
+                        I restarted everything, still didn't work
+                    </p>
+                </div>
+            </div>
+            <!-- 3. -->
+            <div tabindex="0" class="step-float" data-timestamp="485" data-autofocus data-auto-focus
+                data-vid-img="side-bar-links-pages/03-02/03-02-03/media/03-02-03-1.png"
+                data-video="https://www.youtube.com/watch?v=v_E42FkgH2I&list=PLWhMzDKA7vJ5VxoVa32JcCxYl8sHKP4Ds&index=3">
+                <div class="step-vid ">
+                    <video preload="none" playsinline webkit-playsinline poster="side-bar-links-pages/03-02/03-02-03/media/3.png"
+                    src="side-bar-links-pages/03-02/03-02-03/media/3.mov"></video>
+                    <div class="vid-cntrl-btns">
+                        <button class="fwdBtn">&lt;&lt;</button>
+                        <button class="playbtn">></button>
+                        <button class="rwdBtn">>></button>
+                    </div>
+                </div>
+                <div class="step-txt">
+                    <h4>3. it works</h4>
+                    <p>
+                        Documentation from <a target="_blank" target="_blank" href="https://hermesagent.com/docs/user-guide/configuration?utm_source=chatgpt.com#docker-volume-mounts:~:text=The%20terminal.docker_run_as_host_user%20flag%20fixes%20this%20for%20every%20mount%20and%20for%20long%2Dlived%20containers%20that%20are%20never%20removed%3A">
+                            https://hermesagent.com/docs/user-guide/configuration
+                        </a>
+                        says set terminal:
+  <span class="l">docker_run_as_host_user</span>: true   # default: false
+                    </p>
+                    <p>
+                        I did, along with 
+                        <br> Advanced -> Terminal backend -> Execution Backend to Docker 
+                    </p>
+                    <p>
+                        Delete container, close everything restart everything, 
+                        Docker Desktop, hermes desktop ,
+                    </p>
+                    <p>
+                        I restarted everything
+                    </p>
+                    <div class="code-container">
+                        <code tabindex="0" class="copy-code">
+ollama launch hermes-desktop</code>
+                    </div>
+                    
+                    
+                </div>
+                <div tabindex="0" class="step-float" data-video="https://www.youtube.com/watch?app=desktop&v=pTiRfPuTuvU&ra=m" 
+                    data-timestamp="460">
+                    
+                    <div  class="step-txt ">
+                        <h4>4. Working</h4>
+                        <p>
+                        this is now working, but not 100%, NEXT STEP, run hermes itself in a docker to truly contain it then,<br>
+
+                        </p>
+                        <ul>
+                            <li>Connect telegram, whatsapp,slack to that hermes in docker</li>
+                            <li>Connect other computer to that hermes in docker </li>
+                            <li>begin building wiki llms and obsidian</li>
+                        </ul>  
+                        
+                    </div>
                 </div>
                 
-            
             </div>
         </div>
     </div> 
